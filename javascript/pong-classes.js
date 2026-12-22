@@ -16,7 +16,7 @@ export class Game {
     computerDifficultySpeed
   ) {
     this.size = { x: 600, y: 500 }; //container for entire game
-    this.padding = { x: 10, y: 10 }; //white space inside game border
+    this.padding = { x: 50, y: 10 }; //white space inside game border
     this.htmlElement = null; //element on HTML page
     this.mousePosition = { x: 0, y: 0 };
     this.mute = false; //default mute state
